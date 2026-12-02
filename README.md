@@ -367,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Joshit-innit/DSAJourney/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/Joshit-innit/DSAJourney/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Joshit-innit/DSAJourney/tree/master/0200-number-of-islands) |
+| [0226-invert-binary-tree](https://github.com/Joshit-innit/DSAJourney/tree/master/0226-invert-binary-tree) |
 | [0463-island-perimeter](https://github.com/Joshit-innit/DSAJourney/tree/master/0463-island-perimeter) |
 | [0542-01-matrix](https://github.com/Joshit-innit/DSAJourney/tree/master/0542-01-matrix) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Joshit-innit/DSAJourney/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -472,6 +473,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/Joshit-innit/DSAJourney/tree/master/0144-binary-tree-preorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Joshit-innit/DSAJourney/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Joshit-innit/DSAJourney/tree/master/0200-number-of-islands) |
+| [0226-invert-binary-tree](https://github.com/Joshit-innit/DSAJourney/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Joshit-innit/DSAJourney/tree/master/0257-binary-tree-paths) |
 | [0463-island-perimeter](https://github.com/Joshit-innit/DSAJourney/tree/master/0463-island-perimeter) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/Joshit-innit/DSAJourney/tree/master/0501-find-mode-in-binary-search-tree) |
@@ -538,6 +540,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0129-sum-root-to-leaf-numbers](https://github.com/Joshit-innit/DSAJourney/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Joshit-innit/DSAJourney/tree/master/0144-binary-tree-preorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Joshit-innit/DSAJourney/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/Joshit-innit/DSAJourney/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Joshit-innit/DSAJourney/tree/master/0257-binary-tree-paths) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/Joshit-innit/DSAJourney/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Joshit-innit/DSAJourney/tree/master/0543-diameter-of-binary-tree) |
@@ -561,6 +564,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0129-sum-root-to-leaf-numbers](https://github.com/Joshit-innit/DSAJourney/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Joshit-innit/DSAJourney/tree/master/0144-binary-tree-preorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Joshit-innit/DSAJourney/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/Joshit-innit/DSAJourney/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Joshit-innit/DSAJourney/tree/master/0257-binary-tree-paths) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/Joshit-innit/DSAJourney/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Joshit-innit/DSAJourney/tree/master/0543-diameter-of-binary-tree) |
