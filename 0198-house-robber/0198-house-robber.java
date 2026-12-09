@@ -1,0 +1,23 @@
+class Solution {
+    public int dp[];
+    public int find (int nums[], int index) {
+        if (index == 0) {
+            return nums[index];
+        }
+        if (index < 0) {
+            return 0;
+        }
+        if (dp[index] != -1) {
+            return dp[index];
+        }
+        int pick = nums[index] + find (nums, index - 2);
+        int notpick = find (nums, index - 1);
+        return dp[index] = Math.max(pick, notpick);
+    }
+    public int rob(int[] nums) {
+        int n = nums.length;
+        dp = new int[n + 1];
+        Arrays.fill(dp, -1);
+        return find (nums, n - 1);
+    }
+}
