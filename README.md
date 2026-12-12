@@ -286,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Joshit-innit/DSAJourney/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Joshit-innit/DSAJourney/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/Joshit-innit/DSAJourney/tree/master/0044-wildcard-matching) |
+| [0062-unique-paths](https://github.com/Joshit-innit/DSAJourney/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Joshit-innit/DSAJourney/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Joshit-innit/DSAJourney/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Joshit-innit/DSAJourney/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -319,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/Joshit-innit/DSAJourney/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/Joshit-innit/DSAJourney/tree/master/0060-permutation-sequence) |
+| [0062-unique-paths](https://github.com/Joshit-innit/DSAJourney/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Joshit-innit/DSAJourney/tree/master/0070-climbing-stairs) |
 | [0224-basic-calculator](https://github.com/Joshit-innit/DSAJourney/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/Joshit-innit/DSAJourney/tree/master/0231-power-of-two) |
@@ -458,6 +460,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Joshit-innit/DSAJourney/tree/master/0062-unique-paths) |
 | [1201-ugly-number-iii](https://github.com/Joshit-innit/DSAJourney/tree/master/1201-ugly-number-iii) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Joshit-innit/DSAJourney/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 ## Backtracking
