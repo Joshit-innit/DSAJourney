@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Joshit-innit/DSAJourney/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/Joshit-innit/DSAJourney/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Joshit-innit/DSAJourney/tree/master/0051-n-queens) |
+| [0064-minimum-path-sum](https://github.com/Joshit-innit/DSAJourney/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/Joshit-innit/DSAJourney/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/Joshit-innit/DSAJourney/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Joshit-innit/DSAJourney/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Joshit-innit/DSAJourney/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/Joshit-innit/DSAJourney/tree/master/0044-wildcard-matching) |
 | [0062-unique-paths](https://github.com/Joshit-innit/DSAJourney/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/Joshit-innit/DSAJourney/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/Joshit-innit/DSAJourney/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Joshit-innit/DSAJourney/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Joshit-innit/DSAJourney/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -403,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Joshit-innit/DSAJourney/tree/master/0037-sudoku-solver) |
+| [0064-minimum-path-sum](https://github.com/Joshit-innit/DSAJourney/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/Joshit-innit/DSAJourney/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/Joshit-innit/DSAJourney/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Joshit-innit/DSAJourney/tree/master/0240-search-a-2d-matrix-ii) |
