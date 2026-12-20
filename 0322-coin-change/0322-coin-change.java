@@ -18,14 +18,32 @@ class Solution {
         }
         return dp[index][target] = Math.min(pick, notpick);
     }
+
+
     public int coinChange(int[] coins, int amount) {
         this.coins = coins;
         int n = coins.length;
         dp = new int[n][amount + 1];
         for (int row[] : dp) {
-            Arrays.fill(row, -1);
+            Arrays.fill(row, 0);
         }
-        int result = find (n - 1, amount);
+        for (int t = 0; t <= amount; t++) {
+            dp[0][t] = (t % coins[0] == 0) ? t / coins[0] : 1_000_000_000;  
+        }
+        for (int index = 1; index < n; index++) {
+            for (int t = 0; t <= amount; t++) {
+                
+                int nottake = dp[index - 1][t];
+                int take = 1_000_000_000;
+                if (coins[index] <= t) {
+                    take = 1 + dp[index][t - coins[index]];
+                }
+
+                dp[index][t] = Math.min(take, nottake);
+            }
+        }
+        int result = dp[n - 1][amount];
         return result >= 1_000_000_000 ? -1 : result;
+        
     }
 }
