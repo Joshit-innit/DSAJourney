@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0475-heaters](https://github.com/Joshit-innit/DSAJourney/tree/master/0475-heaters) |
 | [0496-next-greater-element-i](https://github.com/Joshit-innit/DSAJourney/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Joshit-innit/DSAJourney/tree/master/0503-next-greater-element-ii) |
+| [0518-coin-change-ii](https://github.com/Joshit-innit/DSAJourney/tree/master/0518-coin-change-ii) |
 | [0526-beautiful-arrangement](https://github.com/Joshit-innit/DSAJourney/tree/master/0526-beautiful-arrangement) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Joshit-innit/DSAJourney/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/Joshit-innit/DSAJourney/tree/master/0542-01-matrix) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/Joshit-innit/DSAJourney/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Joshit-innit/DSAJourney/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/Joshit-innit/DSAJourney/tree/master/0509-fibonacci-number) |
+| [0518-coin-change-ii](https://github.com/Joshit-innit/DSAJourney/tree/master/0518-coin-change-ii) |
 | [0526-beautiful-arrangement](https://github.com/Joshit-innit/DSAJourney/tree/master/0526-beautiful-arrangement) |
 | [0542-01-matrix](https://github.com/Joshit-innit/DSAJourney/tree/master/0542-01-matrix) |
 | [0746-min-cost-climbing-stairs](https://github.com/Joshit-innit/DSAJourney/tree/master/0746-min-cost-climbing-stairs) |
@@ -677,6 +679,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0322-coin-change](https://github.com/Joshit-innit/DSAJourney/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Joshit-innit/DSAJourney/tree/master/0416-partition-equal-subset-sum) |
+| [0518-coin-change-ii](https://github.com/Joshit-innit/DSAJourney/tree/master/0518-coin-change-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
@@ -685,4 +688,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Joshit-innit/DSAJourney/tree/master/0322-coin-change) |
+| [0518-coin-change-ii](https://github.com/Joshit-innit/DSAJourney/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
