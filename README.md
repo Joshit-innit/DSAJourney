@@ -329,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Joshit-innit/DSAJourney/tree/master/0005-longest-palindromic-substring) |
 | [0031-next-permutation](https://github.com/Joshit-innit/DSAJourney/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Joshit-innit/DSAJourney/tree/master/0042-trapping-rain-water) |
+| [0061-rotate-list](https://github.com/Joshit-innit/DSAJourney/tree/master/0061-rotate-list) |
 | [0287-find-the-duplicate-number](https://github.com/Joshit-innit/DSAJourney/tree/master/0287-find-the-duplicate-number) |
 | [0475-heaters](https://github.com/Joshit-innit/DSAJourney/tree/master/0475-heaters) |
 | [0826-most-profit-assigning-work](https://github.com/Joshit-innit/DSAJourney/tree/master/0826-most-profit-assigning-work) |
@@ -695,4 +696,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/Joshit-innit/DSAJourney/tree/master/1143-longest-common-subsequence) |
+## Linked List
+|  |
+| ------- |
+| [0061-rotate-list](https://github.com/Joshit-innit/DSAJourney/tree/master/0061-rotate-list) |
 <!---LeetCode Topics End-->
