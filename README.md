@@ -351,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/Joshit-innit/DSAJourney/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Joshit-innit/DSAJourney/tree/master/0268-missing-number) |
 | [0273-integer-to-english-words](https://github.com/Joshit-innit/DSAJourney/tree/master/0273-integer-to-english-words) |
+| [0319-bulb-switcher](https://github.com/Joshit-innit/DSAJourney/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Joshit-innit/DSAJourney/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Joshit-innit/DSAJourney/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Joshit-innit/DSAJourney/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -700,4 +701,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/Joshit-innit/DSAJourney/tree/master/0061-rotate-list) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Joshit-innit/DSAJourney/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
