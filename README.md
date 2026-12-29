@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/Joshit-innit/DSAJourney/tree/master/0044-wildcard-matching) |
 | [0115-distinct-subsequences](https://github.com/Joshit-innit/DSAJourney/tree/master/0115-distinct-subsequences) |
 | [0131-palindrome-partitioning](https://github.com/Joshit-innit/DSAJourney/tree/master/0131-palindrome-partitioning) |
+| [0132-palindrome-partitioning-ii](https://github.com/Joshit-innit/DSAJourney/tree/master/0132-palindrome-partitioning-ii) |
 | [0224-basic-calculator](https://github.com/Joshit-innit/DSAJourney/tree/master/0224-basic-calculator) |
 | [0257-binary-tree-paths](https://github.com/Joshit-innit/DSAJourney/tree/master/0257-binary-tree-paths) |
 | [0273-integer-to-english-words](https://github.com/Joshit-innit/DSAJourney/tree/master/0273-integer-to-english-words) |
@@ -317,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Joshit-innit/DSAJourney/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Joshit-innit/DSAJourney/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0131-palindrome-partitioning](https://github.com/Joshit-innit/DSAJourney/tree/master/0131-palindrome-partitioning) |
+| [0132-palindrome-partitioning-ii](https://github.com/Joshit-innit/DSAJourney/tree/master/0132-palindrome-partitioning-ii) |
 | [0198-house-robber](https://github.com/Joshit-innit/DSAJourney/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Joshit-innit/DSAJourney/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/Joshit-innit/DSAJourney/tree/master/0322-coin-change) |
