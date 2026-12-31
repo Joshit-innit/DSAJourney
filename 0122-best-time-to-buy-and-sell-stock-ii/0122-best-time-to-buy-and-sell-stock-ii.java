@@ -1,24 +1,34 @@
 class Solution {
+    public int dp[][];
+    public int prices[];
+    public int find (int index, int buy) {
+        if (index == prices.length) {
+            return 0;
+        }
+        if (dp[index][buy] != Integer.MIN_VALUE) {
+            return dp[index][buy];
+        }
+        int profit = 0;
+        if (buy == 1) {
+            profit = Math.max(
+                -prices[index] + find (index + 1, 0),
+                0 + find (index + 1, 1)
+            );
+        }
+        else {
+            profit = Math.max(
+                prices[index] + find (index + 1, 1),
+                0 + find (index + 1, 0)
+            );
+        }
+        return dp[index][buy] = profit;
+    }
     public int maxProfit(int[] prices) {
-    //     int l = 0;
-    //     int r = 1;
-        int maxProfit = 0;
-    // while(r < prices.length) {
-    //     if(prices[l] < prices[r]) {
-    //         int profit = prices[r] - prices[l];
-    //         maxProfit = Math.max(maxProfit, profit);
-    //     }
-    //     else {
-    //         l = r;
-    //     }
-    //     r+=1;
-    // }
-    // return maxProfit;
-            for(int i = 1; i < prices.length; i++) {
-                if(prices[i] > prices[i - 1]) {
-                    maxProfit += prices[i] - prices[i - 1];
-                }
-            }
-       return maxProfit;
+        this.prices = prices;
+        dp = new int[prices.length][2];
+        for (int rows[] : dp) {
+            Arrays.fill(rows, Integer.MIN_VALUE);
+        }
+        return find (0, 1);
     }
 }
